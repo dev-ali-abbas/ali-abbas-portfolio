@@ -1,0 +1,67 @@
+<section class="projects-section">
+
+  <div class="section-header">
+
+    <span>$ ls projects/</span>
+
+    <h2>Featured Projects</h2>
+
+  </div>
+
+  <div class="projects-container">
+
+    @for(project of projects; track project.title){
+
+      <div class="project-card">
+
+        <div class="project-terminal">
+
+          <span class="green">$ project-info</span>
+
+        </div>
+
+        <h3>{{ project.title }}</h3>
+
+        <span class="role">
+          {{ project.role }}
+        </span>
+
+        <p class="description">
+          {{ project.description }}
+        </p>
+
+        <div class="tech-stack">
+
+          @for(tech of project.technologies; track tech){
+
+            <span class="tech-chip">
+              {{ tech }}
+            </span>
+
+          }
+
+        </div>
+
+        <div class="achievements">
+
+          <h4>Key Contributions</h4>
+
+          <ul>
+
+            @for(item of project.achievements; track item){
+
+              <li>{{ item }}</li>
+
+            }
+
+          </ul>
+
+        </div>
+
+      </div>
+
+    }
+
+  </div>
+
+</section>

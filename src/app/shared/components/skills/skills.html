@@ -1,0 +1,87 @@
+<section class="skills-section">
+
+  <div class="section-header">
+
+    <span>$ ls skills/</span>
+
+    <h2>Tech Stack</h2>
+
+  </div>
+
+  <div class="skills-wrapper">
+
+    <div class="skills-card">
+
+      <h3>Frontend</h3>
+
+      <div class="chips">
+
+        @for(skill of frontend; track skill){
+
+          <span class="chip">
+            {{ skill }}
+          </span>
+
+        }
+
+      </div>
+
+    </div>
+
+    <div class="skills-card">
+
+      <h3>State Management</h3>
+
+      <div class="chips">
+
+        @for(skill of stateManagement; track skill){
+
+          <span class="chip">
+            {{ skill }}
+          </span>
+
+        }
+
+      </div>
+
+    </div>
+
+    <div class="skills-card">
+
+      <h3>UI Libraries</h3>
+
+      <div class="chips">
+
+        @for(skill of uiLibraries; track skill){
+
+          <span class="chip">
+            {{ skill }}
+          </span>
+
+        }
+
+      </div>
+
+    </div>
+
+    <div class="skills-card">
+
+      <h3>Tools & Charts</h3>
+
+      <div class="chips">
+
+        @for(skill of tools; track skill){
+
+          <span class="chip">
+            {{ skill }}
+          </span>
+
+        }
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>

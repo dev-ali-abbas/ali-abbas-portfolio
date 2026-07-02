@@ -1,0 +1,47 @@
+.about-section {
+
+  padding: 100px 80px;
+}
+
+@media (max-width: 576px) {
+
+  .about-section {
+
+    padding: 60px 20px;
+  }
+
+}
+
+.section-header span {
+
+  color: #64ff64;
+}
+
+.section-header h2 {
+
+  margin-top: 15px;
+
+  font-size: 48px;
+}
+
+.about-card {
+
+  margin-top: 40px;
+
+  background: #0f0f0f;
+
+  border: 1px solid rgba(100,255,100,.15);
+
+  border-radius: 20px;
+
+  padding: 40px;
+}
+
+.about-card p {
+
+  font-size: 18px;
+
+  line-height: 2;
+
+  color: #bdbdbd;
+}
